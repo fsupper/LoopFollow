@@ -17,7 +17,8 @@ env:
 jobs:
   # use a single runner for these sequential steps
   check_status:
-    runs-on: ubuntu-latest
+    # runs-on: ubuntu-latest
+    runs-on: self-hosted
     name: Check status to decide whether to build
     permissions:
       contents: write
